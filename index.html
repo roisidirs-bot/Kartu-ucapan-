@@ -3,14 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kartu Estetik Ramadhan</title>
+  <title>Kartu Estetik</title>
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       display: flex;
       flex-direction: column;
@@ -22,34 +17,19 @@
       padding: 20px;
       font-family: sans-serif;
     }
-
     .frame-gambar {
-      position: relative;
       width: 100%;
       max-width: 340px;
-      aspect-ratio: 9 / 14;
       border-radius: 22px;
       overflow: hidden;
       box-shadow: 0 25px 50px rgba(0, 0, 0, 0.9), 0 0 25px rgba(212, 175, 55, 0.25);
       border: 1.5px solid rgba(245, 208, 97, 0.45);
     }
-
     .frame-gambar img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
     }
-
-    /* Efek cahaya hangat halus di pinggiran foto */
-    .frame-gambar::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10, 7, 5, 0.45) 0%, transparent 35%);
-      pointer-events: none;
-    }
-
     .btn-download {
       padding: 12px 26px;
       background: linear-gradient(135deg, #f5d061, #c59b27);
@@ -58,18 +38,16 @@
       border-radius: 12px;
       font-weight: bold;
       font-size: 14px;
-      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
     }
   </style>
 </head>
 <body>
 
   <div class="frame-gambar">
-    <!-- Gambar Foto Asli Lentera Ramadhan -->
-    <img src="https://unsplash.com" alt="Lentera Ramadhan Estetik">
+    <img src="Screenshot_20261229-145529.png" alt="Gambar Estetik">
   </div>
 
-  <a class="btn-download" href="https://unsplash.com" target="_blank">Buka & Simpan Gambar HD</a>
+  <a class="btn-download" href="Screenshot_20261229-145529.png" download>Simpan Gambar HD</a>
 
 </body>
 </html>
